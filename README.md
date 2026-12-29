@@ -18,12 +18,12 @@ Website: **https://naked-cli.cc**
 
 ## Download
 
-**Current release: [1.0.4](https://github.com/axelbaumlisto/naked/releases/tag/v1.0.4)** — 28 Dec 2026
+**Current release: [1.0.5](https://github.com/axelbaumlisto/naked/releases/tag/v1.0.5)** — 29 Dec 2026
 
 | Platform | Get it | Notes |
 |---|---|---|
-| macOS (Apple silicon, 12+) | `brew install axelbaumlisto/naked/naked` · [naked-1.0.4-mac.dmg](https://github.com/axelbaumlisto/naked/releases/download/v1.0.4/naked-1.0.4-mac.dmg) | Signed with Developer ID and notarized by Apple. Update: `brew upgrade naked` |
-| Linux x86_64 (Debian/Ubuntu) | [naked_1.0.4_amd64.deb](https://github.com/axelbaumlisto/naked/releases/download/v1.0.4/naked_1.0.4_amd64.deb) | `sudo apt install ./naked_1.0.4_amd64.deb` (needs `libwebkit2gtk-4.1-0`) |
+| macOS (Apple silicon, 12+) | `brew install axelbaumlisto/naked/naked` · [naked-1.0.5-mac.dmg](https://github.com/axelbaumlisto/naked/releases/download/v1.0.5/naked-1.0.5-mac.dmg) | Signed with Developer ID and notarized by Apple. Update: `brew upgrade naked` |
+| Linux x86_64 (Debian/Ubuntu) | [naked_1.0.5_amd64.deb](https://github.com/axelbaumlisto/naked/releases/download/v1.0.5/naked_1.0.5_amd64.deb) | `sudo apt install ./naked_1.0.5_amd64.deb` (needs `libwebkit2gtk-4.1-0`) |
 | iPhone · iPad | [TestFlight](https://testflight.apple.com/join/Y1HaR5gj) | Beta |
 
 Every release lists the SHA‑256 of its files in `SHA256SUMS`.
@@ -32,6 +32,7 @@ Every release lists the SHA‑256 of its files in `SHA256SUMS`.
 
 | Version | Date | Files |
 |---|---|---|
+| [1.0.5](https://github.com/axelbaumlisto/naked/releases/tag/v1.0.5) | 2026-12-29 | [macOS .dmg (notarized)](https://github.com/axelbaumlisto/naked/releases/download/v1.0.5/naked-1.0.5-mac.dmg) · [Linux .deb](https://github.com/axelbaumlisto/naked/releases/download/v1.0.5/naked_1.0.5_amd64.deb) · [Linux AppImage](https://github.com/axelbaumlisto/naked/releases/download/v1.0.5/naked_1.0.5_amd64.AppImage) · [SHA256SUMS](https://github.com/axelbaumlisto/naked/releases/download/v1.0.5/SHA256SUMS) |
 | [1.0.4](https://github.com/axelbaumlisto/naked/releases/tag/v1.0.4) | 2026-12-28 | [macOS .dmg (notarized)](https://github.com/axelbaumlisto/naked/releases/download/v1.0.4/naked-1.0.4-mac.dmg) · [Linux .deb](https://github.com/axelbaumlisto/naked/releases/download/v1.0.4/naked_1.0.4_amd64.deb) · [SHA256SUMS](https://github.com/axelbaumlisto/naked/releases/download/v1.0.4/SHA256SUMS) |
 | [1.0.3](https://github.com/axelbaumlisto/naked/releases/tag/v1.0.3) | 2026-12-10 | [macOS .dmg (notarized)](https://github.com/axelbaumlisto/naked/releases/download/v1.0.3/naked-1.0.3-mac.dmg) · [Linux .deb](https://github.com/axelbaumlisto/naked/releases/download/v1.0.3/naked_1.0.3_amd64.deb) · [SHA256SUMS](https://github.com/axelbaumlisto/naked/releases/download/v1.0.3/SHA256SUMS) |
 | [0.1.0-beta.7](https://github.com/axelbaumlisto/naked/releases/tag/v0.1.0-beta.7) | 2026-12-08 | [macOS .dmg (notarized)](https://github.com/axelbaumlisto/naked/releases/download/v0.1.0-beta.7/naked-0.1.0-beta.7-mac.dmg) · [Linux .deb](https://github.com/axelbaumlisto/naked/releases/download/v0.1.0-beta.7/naked_0.1.0-beta.7_amd64.deb) · [SHA256SUMS](https://github.com/axelbaumlisto/naked/releases/download/v0.1.0-beta.7/SHA256SUMS) |
